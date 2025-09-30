@@ -14,9 +14,9 @@ h2 {
 
 .container {
   display: grid;
-  grid-template-columns: repeat(3, 100px); /* 3 columns */
-  grid-template-rows: repeat(3, 100px);    /* 3 rows */
-  /* gap: 10px; space between boxes */
+  grid-template-columns: repeat(3, 100px);  
+  grid-template-rows: repeat(3, 100px);     
+  
   justify-content: center;
   margin: 0 auto;
 }
@@ -40,7 +40,7 @@ h2 {
   padding: 12px 24px;
   font-size: 1rem;
   font-weight: bold;
-  background: #ff4d4d;   /* red background */
+  background: #ff4d4d;    
   color: white;
   border: none;
   border-radius: 8px;
@@ -50,19 +50,19 @@ h2 {
 }
 
 .reset-btn:hover {
-  background: #e63939;   /* darker red on hover */
-  transform: scale(1.05); /* slight zoom effect */
+  background: #e63939;   
+  transform: scale(1.05);  
 }
 
 .reset-btn:active {
-  transform: scale(0.95); /* press effect */
+  transform: scale(0.95);  
 }
 #new-btn {
   margin-top: 20px;
   padding: 12px 24px;
   font-size: 1rem;
   font-weight: bold;
-  background: #ff4d4d;   /* red background */
+  background: #ff4d4d;    
   color: white;
   border: none;
   border-radius: 8px;
@@ -72,12 +72,13 @@ h2 {
 }
 
 #new-btn:hover {
-  background: #e63939;   /* darker red on hover */
-  transform: scale(1.05); /* slight zoom effect */
+  background: #e63939;    
+  transform: scale(1.05);  
 }
 
 #new-btn:active {
-  transform: scale(0.95); /* press effect */
+  transform: scale(0.95);  
+     
 }
 #msg {
   color: #ffffc7;
@@ -95,4 +96,5 @@ h2 {
 
 .hide {
   display: none;
+
 }
